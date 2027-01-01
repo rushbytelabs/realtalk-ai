@@ -60,7 +60,7 @@ Grab the latest installer from [Releases](https://github.com/rushbytelabs/realta
 
 ### What launch looks like
 
-1. A small dark splash window shows the app icon, the current boot step and a progress bar while Postgres starts and the Next.js server reports healthy.
+1. A small dark splash window shows the app icon in a breathing halo and the current boot step while Postgres starts and the Next.js server reports healthy; if boot fails it turns red and offers a Retry button.
 2. The main window loads `http://127.0.0.1:<port>`: Ava fades in on the stage, greets you with "Hi, I'm Ava." and three starter prompts, and the side panel is open on Transcript.
 3. Closing the window stops both the app server and Postgres cleanly. If the app crashes, the next launch clears the stale server and reuses the data directory.
 

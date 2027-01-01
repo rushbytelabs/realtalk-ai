@@ -11,6 +11,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Repository documentation baseline: README with animated banner and real screenshots, MIT license, changelog,
   contribution guide, security policy, support guide, code of conduct, editor and git attributes.
 
+### Changed
+- Boot splash: critical styles are inlined into `src/renderer/index.html` so the window paints styled before the
+  module script loads, `aria-busy` follows the boot state and a `<noscript>` fallback explains the failure.
+- Installer: fuller version metadata and links, bundles `LICENSE` and `README.md` with an Apps & features readme
+  link, clears the previous `resources/app-server` on upgrade and writes a setup log.
+
 ## [1.0.0] - 2027-01-01
 
 ### Added
