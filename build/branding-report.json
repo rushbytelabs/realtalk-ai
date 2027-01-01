@@ -1,0 +1,141 @@
+{
+  "name": "RealTalk AI",
+  "logo": "E:\\GITHUB\\realistic-human-ai-assistant\\public\\icons\\icon-512.png",
+  "placeholder_monogram": false,
+  "palette": {
+    "accent": "#7C3AED",
+    "accent2": "#22D3EE",
+    "bg": "#0B0D1F"
+  },
+  "files": {
+    "build/icon.ico": {
+      "format": "ICO",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "bytes": 79177,
+      "ico_sizes": [
+        [
+          16,
+          16
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          256,
+          256
+        ]
+      ]
+    },
+    "build/icon.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "bytes": 107535
+    },
+    "resources/icon.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "bytes": 38445
+    },
+    "build/wizard-image.bmp": {
+      "format": "BMP",
+      "width": 202,
+      "height": 386,
+      "mode": "RGB",
+      "bytes": 234742
+    },
+    "build/wizard-image@150.bmp": {
+      "format": "BMP",
+      "width": 336,
+      "height": 643,
+      "mode": "RGB",
+      "bytes": 648198
+    },
+    "build/wizard-image@200.bmp": {
+      "format": "BMP",
+      "width": 430,
+      "height": 824,
+      "mode": "RGB",
+      "bytes": 1064662
+    },
+    "build/wizard-small.bmp": {
+      "format": "BMP",
+      "width": 97,
+      "height": 97,
+      "mode": "RGB",
+      "bytes": 28378
+    },
+    "build/wizard-small@200.bmp": {
+      "format": "BMP",
+      "width": 124,
+      "height": 124,
+      "mode": "RGB",
+      "bytes": 46182
+    },
+    "build/wizard-small@250.bmp": {
+      "format": "BMP",
+      "width": 159,
+      "height": 159,
+      "mode": "RGB",
+      "bytes": 76374
+    },
+    "build/wizard-small@100.bmp": {
+      "format": "BMP",
+      "width": 58,
+      "height": 58,
+      "mode": "RGB",
+      "bytes": 10262
+    },
+    "build/wizard-small@125.bmp": {
+      "format": "BMP",
+      "width": 77,
+      "height": 77,
+      "mode": "RGB",
+      "bytes": 17918
+    },
+    "build/wizard-small@175.bmp": {
+      "format": "BMP",
+      "width": 116,
+      "height": 116,
+      "mode": "RGB",
+      "bytes": 40422
+    },
+    "build/wizard-small@225.bmp": {
+      "format": "BMP",
+      "width": 143,
+      "height": 143,
+      "mode": "RGB",
+      "bytes": 61830
+    }
+  }
+}

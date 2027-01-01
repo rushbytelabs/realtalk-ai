@@ -1,0 +1,18 @@
+{
+  "name": "RealTalk AI — Ava",
+  "short_name": "Ava",
+  "description": "Talk with Ava, a blunt, expressive virtual AI assistant that listens, speaks and lip-syncs in real time.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#05060c",
+  "theme_color": "#05060c",
+  "categories": ["productivity", "entertainment"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

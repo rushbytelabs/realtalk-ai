@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; }
+body { overflow: hidden; }
+
+.glass {
+  background: rgb(255 255 255 / 0.045);
+  border: 1px solid rgb(255 255 255 / 0.09);
+  backdrop-filter: blur(18px) saturate(140%);
+  box-shadow: 0 8px 40px rgb(0 0 0 / 0.35), inset 0 1px 0 rgb(255 255 255 / 0.05);
+}
+
+.stage { --accent: 99 102 241; --glow: var(--accent); }
+.stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 50% 45% at 50% 38%, rgb(var(--glow) / 0.22), transparent 70%),
+    radial-gradient(ellipse 80% 60% at 50% 110%, rgb(var(--glow) / 0.1), transparent 70%);
+  transition: opacity 0.6s;
+  z-index: 0;
+}
+.stage > canvas { position: relative; z-index: 1; }
+.state-listening { --glow: 34 211 238; }
+.state-thinking { --glow: 168 85 247; }
+.state-speaking { --glow: var(--accent); }
+.state-interrupted { --glow: 251 146 60; }
+.state-error { --glow: 244 63 94; }
+
+/* ---- stage backdrops: pure CSS, sits between the page and the avatar canvas ---- */
+.stage-backdrop {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 35%, rgb(var(--accent) / 0.12), transparent 65%), #05060c;
+}
+.stage > canvas { z-index: 2; }
+
+.backdrop-rain {
+  background:
+    linear-gradient(180deg, rgba(8, 13, 26, 0.92), rgba(5, 6, 12, 1)),
+    repeating-linear-gradient(104deg, transparent 0 9px, rgb(165 200 255 / 0.07) 9px 10px, transparent 10px 23px);
+}
+.backdrop-rain::after {
+  content: "";
+  position: absolute;
+  inset: -40% -10%;
+  background: repeating-linear-gradient(100deg, transparent 0 26px, rgb(190 220 255 / 0.1) 26px 27px, transparent 27px 64px);
+  animation: rain 0.9s linear infinite;
+}
+@keyframes rain { to { transform: translate3d(-40px, 520px, 0); } }
+
+.backdrop-neon {
+  background:
+    radial-gradient(ellipse 60% 50% at 12% 85%, rgb(var(--accent) / 0.28), transparent 70%),
+    radial-gradient(ellipse 55% 45% at 90% 15%, rgb(34 211 238 / 0.2), transparent 70%),
+    linear-gradient(180deg, #080516, #05060c 70%);
+}
+.backdrop-neon::after {
+  content: "";
+  position: absolute;
+  inset: 62% -10% -10% -10%;
+  background:
+    repeating-linear-gradient(90deg, rgb(var(--accent) / 0.22) 0 2px, transparent 2px 70px),
+    repeating-linear-gradient(0deg, rgb(34 211 238 / 0.18) 0 2px, transparent 2px 46px);
+  transform: perspective(500px) rotateX(58deg);
+  transform-origin: top;
+  mask-image: linear-gradient(to bottom, rgb(0 0 0 / 0.7), transparent 85%);
+}
+
+.backdrop-grid {
+  background:
+    radial-gradient(ellipse at 50% 30%, rgb(var(--accent) / 0.15), transparent 60%),
+    #05060c;
+}
+.backdrop-grid::after {
+  content: "";
+  position: absolute;
+  inset: 40% -30% -30% -30%;
+  background:
+    repeating-linear-gradient(90deg, rgb(var(--accent) / 0.18) 0 1px, transparent 1px 54px),
+    repeating-linear-gradient(0deg, rgb(var(--accent) / 0.18) 0 1px, transparent 1px 54px);
+  transform: perspective(600px) rotateX(62deg);
+  transform-origin: top;
+  mask-image: linear-gradient(to bottom, rgb(0 0 0 / 0.85), transparent 90%);
+}
+
+.backdrop-ember {
+  background:
+    radial-gradient(ellipse 50% 42% at 50% 78%, rgb(251 146 60 / 0.26), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 50% 10%, #100607, transparent 70%),
+    #070404;
+}
+.backdrop-ember::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(2px 2px at 12% 88%, rgb(255 190 120 / 0.85), transparent 60%),
+    radial-gradient(1.5px 1.5px at 28% 66%, rgb(255 150 80 / 0.7), transparent 60%),
+    radial-gradient(2px 2px at 44% 92%, rgb(255 200 140 / 0.8), transparent 60%),
+    radial-gradient(1.5px 1.5px at 63% 74%, rgb(255 160 90 / 0.7), transparent 60%),
+    radial-gradient(2px 2px at 78% 90%, rgb(255 190 120 / 0.8), transparent 60%),
+    radial-gradient(1.5px 1.5px at 88% 60%, rgb(255 140 70 / 0.65), transparent 60%);
+  animation: embers 6.5s ease-in infinite;
+}
+@keyframes embers {
+  from { transform: translateY(8%) scale(1); opacity: 0.85; }
+  to { transform: translateY(-34%) scale(1.06); opacity: 0; }
+}
+
+.orb {
+  background: radial-gradient(circle at 35% 30%, #a5b4fc, #4338ca 45%, #0b0d1f 75%);
+  box-shadow: 0 60px 60px rgb(99 102 241 / 0.45);
+  animation: breathe 3.5s ease-in-out infinite;
+}
+@keyframes breathe { 50% { transform: scale(1.06); } }
+
+.mic-live { animation: ripple 1.6s ease-out infinite; }
+@keyframes ripple {
+  from { box-shadow: 0 0 0 0 rgb(34 211 238 / 0.55); }
+  to { box-shadow: 0 0 0 16px rgb(34 211 238 / 0); }
+}
+
+.dot { width: 6px; height: 6px; border-radius: 99px; background: currentColor; animation: blink 1.1s infinite; }
+.dot:nth-child(2) { animation-delay: 0.15s; }
+.dot:nth-child(3) { animation-delay: 0.3s; }
+@keyframes blink { 0%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
+
+.heading { font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #a5b4fc; }
+.scroll-thin { scrollbar-width: thin; scrollbar-color: rgb(255 255 255 / 0.15) transparent; }
+
+@media (prefers-reduced-motion: reduce) {
+  .orb, .mic-live, .dot, .backdrop-rain::after, .backdrop-ember::after { animation: none; }
+}
