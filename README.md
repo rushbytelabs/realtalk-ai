@@ -17,6 +17,7 @@
   <img src="https://img.shields.io/badge/React-19-61dafb?style=flat-square&logo=react&logoColor=white" alt="React 19">
   <img src="https://img.shields.io/badge/TypeScript-5.9-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 5.9">
   <img src="https://img.shields.io/badge/PostgreSQL-18-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL 18">
+  <a href="https://buymeacoffee.com/rushbytelabs"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee"></a>
 </p>
 
 **RealTalk AI** puts **Ava** on your desktop: an animated Three.js avatar with a blunt, unfiltered mouth. She listens, talks back out loud with real lip-sync, remembers what you tell her, keeps a relationship meter, and runs local tools - timers, clipboard, web search, camera and screen looks - while a full chat manager keeps every conversation on your own machine.
@@ -163,6 +164,14 @@ The avatar comes from the [TalkingHead](https://github.com/met4citizen/TalkingHe
 ARKit and Oculus viseme blendshapes (update `CHARACTERS` in `src/lib/settings.ts`).
 
 The source code is MIT-licensed (see [LICENSE](LICENSE)); the third-party avatar asset above keeps its own terms.
+
+## Support
+
+RealTalk AI is free, open source and built by RushByte Labs in the open. If it earns a place on your desktop, you can keep the coffee coming:
+
+<a href="https://buymeacoffee.com/rushbytelabs"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-rushbytelabs-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee"></a>
+
+Questions, bug reports and feature requests go through [SUPPORT.md](SUPPORT.md).
 
 ## Contributing, security and support
 

@@ -20,3 +20,8 @@
 
 ## Commercial support
 None is offered unless stated in the README.
+
+## Supporting the project
+RealTalk AI is free and MIT-licensed. If you want to support development, you can buy the maintainer a coffee:
+
+- [Buy Me a Coffee - rushbytelabs](https://buymeacoffee.com/rushbytelabs)
