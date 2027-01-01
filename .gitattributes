@@ -19,6 +19,7 @@
 *.toml text
 *.html text
 *.css text
+*.iss text
 *.svg text
 
 # Binaries (never diff or merge as text)
