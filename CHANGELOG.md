@@ -10,7 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Repository documentation baseline: README with animated banner and real screenshots, MIT license, changelog,
   contribution guide, security policy, support guide, code of conduct, editor and git attributes.
-- Buy Me a Coffee link (`buymeacoffee.com/rushbytelabs`) in the README badges, `## Support` section and `SUPPORT.md`.
+- Buy Me a Coffee Sponsor button via `.github/FUNDING.yml` (`buy_me_a_coffee: rushbytelabs`) plus links in the
+  README badges, `## Support` section and `SUPPORT.md`.
 
 ### Changed
 - Boot splash: critical styles are inlined into `src/renderer/index.html` so the window paints styled before the
